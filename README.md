@@ -13,7 +13,7 @@
 <br>
 <br>
 <br>
-<p></P><img width="672" height="271" alt="Screenshot 2026-02-20 164414" src="https://github.com/user-attachments/assets/dab57c5e-46c2-4804-b3a3-3981ca48ca10" /><br>Setting security level on vlan interfaces, naming them and also supplying ip information so we can route through them properly. We assigned these vlans to the ports being used by our internal and external traffic.</p>
+<p></P><img width="672" height="271" alt="Screenshot 2026-02-20 164414" src="https://github.com/user-attachments/assets/dab57c5e-46c2-4804-b3a3-3981ca48ca10" /><br>Setting security level on vlan interfaces, naming them and also supplying ip information so we can route through them properly and towards our public facing router and to the internet. We assigned these vlans to the ports being used by our internal and external traffic.</p>
 <br>
 <br>
 <br>
