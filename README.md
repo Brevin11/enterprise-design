@@ -6,7 +6,8 @@
 <br>
 <br>
 <br>
-<p><img width="799" height="679" alt="Screenshot 2026-02-20 164302" src="https://github.com/user-attachments/assets/e2a3d229-6499-4a72-8e44-d5d3035f68aa" /><br>Logical view of my network</P>
+<p><img width="787" height="734" alt="Screenshot 2026-02-20 173031" src="https://github.com/user-attachments/assets/f36c84cc-9166-483d-bfcd-b17e575eec6a" />
+<br>Logical view of my network</P>
 <br>
 <br>
 <br>
